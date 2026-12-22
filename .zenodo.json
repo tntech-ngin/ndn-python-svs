@@ -1,0 +1,43 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.13039/100000001::2126148"
+    }
+  ],
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "information-centric networking",
+    "State Vector Sync",
+    "Python"
+  ],
+  "license": "LGPL-2.1",
+  "title": "ndn-python-svs: State Vector Sync for NDN in Python (NGIN Lab fork)",
+  "description": "A Python library implementing the NDN State Vector Sync (SVS) protocol for synchronizing distributed real-time applications. This is the NGIN Lab fork (https://github.com/tianyuan129/ndn-python-svs), used by the Hydra federated data repository. The SVS protocol design is described at https://named-data.github.io/StateVectorSync/. Supported by NSF award 2126148.",
+  "creators": [
+    {
+      "name": "Presley, Justin C.",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Porteiro, Gabriel",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Yu, Tianyuan",
+      "affiliation": "University of California, Los Angeles"
+    },
+    {
+      "name": "Moll, Philipp"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tianyuan129/ndn-python-svs",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
